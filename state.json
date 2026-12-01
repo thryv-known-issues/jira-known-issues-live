@@ -109,7 +109,7 @@
     "TP-43573": "2026-11-19T19:00:22.402285+00:00"
   },
   "last_digest_dm": "2026-11-30T15:45:18.450704+00:00",
-  "last_full_run": "2026-12-01T02:45:19.633845+00:00",
+  "last_full_run": "2026-12-01T03:45:26.553229+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -197,6 +197,7 @@
     "LEADS-1711": "Done",
     "LEADS-1712": "Done",
     "LEADS-1816": "Ready for Dev",
+    "LEADS-1825": "Ready for Dev",
     "LEADS-861": "Done",
     "MCI-588": "Dev Backlog",
     "SEO-388": "Done",
@@ -296,6 +297,7 @@
     "TP-44423": "Ready for Dev",
     "TP-44454": "Ready for Dev",
     "TP-44642": "Ready for Dev",
+    "TP-44658": "Ready for Dev",
     "TPS-236": "Closed",
     "TPS-242": "Closed",
     "TPS-246": "Closed",
