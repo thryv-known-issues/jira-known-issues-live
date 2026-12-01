@@ -112,7 +112,7 @@
     "TP-43573": "2026-11-19T19:00:22.402285+00:00"
   },
   "last_digest_dm": "2026-12-01T14:45:18.974115+00:00",
-  "last_full_run": "2026-12-01T18:45:24.421477+00:00",
+  "last_full_run": "2026-12-01T19:45:23.723984+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -169,7 +169,7 @@
       "channel_posts": 9,
       "daily_lists": 2,
       "people_tagged": 17,
-      "status_dms": 5,
+      "status_dms": 6,
       "table_drops_alerted": 1,
       "table_resolved_alerted": 18,
       "tickets_announced": 15
@@ -187,7 +187,7 @@
     "CUS-13251": "Code Review",
     "CUS-13258": "Ready for Dev",
     "DATA-2070": "Dev In Progress",
-    "DSEO-2694": "Dev In Progress",
+    "DSEO-2694": "Closed",
     "LEADS-1243": "Done",
     "LEADS-1412": "Done",
     "LEADS-1418": "Done",
@@ -639,7 +639,7 @@
       "TP-41420": 19279920,
       "TP-41486": 19251767,
       "TP-41489": 20174827,
-      "TP-41495": 20250900,
+      "TP-41495": 20255602,
       "TP-41500": 19369280,
       "TP-41582": 19359022,
       "TP-41584": 20093436,
@@ -724,6 +724,7 @@
       "TP-44664": 20253071,
       "TP-44665": 20248233,
       "TP-44671": 20249935,
+      "TP-44713": 20255641,
       "TP-8135": 20009824,
       "TSM-471460": 19273841,
       "TSM-476764": 19274317,
