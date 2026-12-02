@@ -112,8 +112,8 @@
     "TP-40589": "2026-11-27T18:45:16.675768+00:00",
     "TP-43573": "2026-11-19T19:00:22.402285+00:00"
   },
-  "last_digest_dm": "2026-12-01T14:45:18.974115+00:00",
-  "last_full_run": "2026-12-02T13:45:18.406457+00:00",
+  "last_digest_dm": "2026-12-02T14:45:24.799028+00:00",
+  "last_full_run": "2026-12-02T14:45:26.978932+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -169,12 +169,13 @@
       "announce_minutes_samples": 24,
       "announce_minutes_total": 770.81,
       "channel_posts": 15,
-      "daily_lists": 2,
+      "daily_lists": 3,
       "duplicates_consolidated": 2,
       "people_tagged": 29,
       "status_dms": 9,
       "table_drops_alerted": 2,
       "table_resolved_alerted": 20,
+      "table_rows_restored": 1,
       "tickets_announced": 25
     }
   },
@@ -560,7 +561,7 @@
       "SW-1968": 20234958,
       "SW-1977": 20237294,
       "SW-1991": 20258963,
-      "SW-1993": 20257662,
+      "SW-1993": 20270438,
       "SW-1994": 20254570,
       "SW-461": 20154783,
       "SW-790": 19596671,
