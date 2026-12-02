@@ -104,14 +104,15 @@
     "TP-44321": "2026-11-25T06:45:23.832202+00:00",
     "TP-44513": "2026-11-26T06:45:13.706841+00:00",
     "TP-44637": "2026-12-01T04:45:16.007596+00:00",
-    "TP-44662": "2026-12-01T15:45:19.224449+00:00"
+    "TP-44662": "2026-12-01T15:45:19.224449+00:00",
+    "TP-44665": "2026-12-02T05:45:16.717451+00:00"
   },
   "channel_incoming": {
     "TP-40589": "2026-11-27T18:45:16.675768+00:00",
     "TP-43573": "2026-11-19T19:00:22.402285+00:00"
   },
   "last_digest_dm": "2026-12-01T14:45:18.974115+00:00",
-  "last_full_run": "2026-12-02T04:45:19.200140+00:00",
+  "last_full_run": "2026-12-02T05:45:18.699891+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -164,15 +165,15 @@
     },
     "2026-W49": {
       "announce_minutes_ignored": 1,
-      "announce_minutes_samples": 19,
-      "announce_minutes_total": 650.4,
-      "channel_posts": 12,
+      "announce_minutes_samples": 20,
+      "announce_minutes_total": 656.04,
+      "channel_posts": 13,
       "daily_lists": 2,
-      "people_tagged": 23,
+      "people_tagged": 25,
       "status_dms": 7,
       "table_drops_alerted": 2,
       "table_resolved_alerted": 20,
-      "tickets_announced": 20
+      "tickets_announced": 21
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
@@ -728,7 +729,7 @@
       "TP-44661": 20254907,
       "TP-44662": 20249121,
       "TP-44664": 20255736,
-      "TP-44665": 20248233,
+      "TP-44665": 20263790,
       "TP-44671": 20257441,
       "TP-44713": 20255641,
       "TP-44727": 20256599,
