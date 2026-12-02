@@ -110,7 +110,7 @@
     "TP-43573": "2026-11-19T19:00:22.402285+00:00"
   },
   "last_digest_dm": "2026-12-02T14:45:24.799028+00:00",
-  "last_full_run": "2026-12-02T22:45:19.292346+00:00",
+  "last_full_run": "2026-12-02T23:45:19.883104+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -169,7 +169,7 @@
       "daily_lists": 3,
       "duplicates_consolidated": 2,
       "people_tagged": 39,
-      "status_dms": 11,
+      "status_dms": 12,
       "table_drops_alerted": 2,
       "table_resolved_alerted": 24,
       "table_rows_restored": 1,
@@ -322,7 +322,7 @@
     "TSM-489701": "Done",
     "TSM-490779": "Done",
     "TSM-578891": "Done",
-    "TSM-579250": "Open",
+    "TSM-579250": "Canceled",
     "TSM-581275": "Waiting for approval"
   },
   "table_watch": {
