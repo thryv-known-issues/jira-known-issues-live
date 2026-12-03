@@ -4,6 +4,7 @@
     "CCPT-5290": "2026-11-24T16:45:19.214474+00:00",
     "CCPT-5327": "2026-11-30T20:45:16.521576+00:00",
     "CCPT-5331": "2026-11-24T18:45:18.266332+00:00",
+    "CCPT-5472": "2026-12-03T20:45:17.088632+00:00",
     "LEADS-1494": "2026-11-25T18:45:15.907883+00:00",
     "LEADS-1649": "2026-11-21T05:00:18.836161+00:00",
     "LEADS-1760": "2026-11-19T22:00:21.514892+00:00",
@@ -103,7 +104,7 @@
     "TP-45026": "2026-12-03T16:45:18.036652+00:00"
   },
   "last_digest_dm": "2026-12-03T14:45:29.403981+00:00",
-  "last_full_run": "2026-12-03T19:45:29.297820+00:00",
+  "last_full_run": "2026-12-03T20:45:21.820416+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -156,19 +157,19 @@
     },
     "2026-W49": {
       "announce_minutes_ignored": 1,
-      "announce_minutes_samples": 35,
-      "announce_minutes_total": 1107.98,
-      "channel_posts": 24,
+      "announce_minutes_samples": 36,
+      "announce_minutes_total": 1164.64,
+      "channel_posts": 25,
       "daily_lists": 4,
       "duplicates_consolidated": 2,
       "fix_incoming_announced": 1,
-      "people_tagged": 47,
+      "people_tagged": 48,
       "status_dms": 14,
       "table_bulk_flagged": 1,
       "table_drops_alerted": 2,
       "table_resolved_alerted": 25,
       "table_rows_restored": 1,
-      "tickets_announced": 36
+      "tickets_announced": 37
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
