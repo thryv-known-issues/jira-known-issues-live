@@ -106,7 +106,7 @@
     "TP-45026": "2026-12-03T16:45:18.036652+00:00"
   },
   "last_digest_dm": "2026-12-03T14:45:29.403981+00:00",
-  "last_full_run": "2026-12-04T03:45:16.048076+00:00",
+  "last_full_run": "2026-12-04T04:45:22.158579+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -187,6 +187,7 @@
     "CUS-13258": "Code Review",
     "DATA-2070": "Dev In Progress",
     "DSEO-2694": "Closed",
+    "DSEO-2786": "Open",
     "LEADS-1243": "Done",
     "LEADS-1412": "Done",
     "LEADS-1418": "Done",
