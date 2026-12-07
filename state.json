@@ -27,7 +27,9 @@
     "SEO-457": "2026-11-24T06:45:14.827500+00:00",
     "SEO-462": "2026-11-26T20:45:15.214811+00:00",
     "SEO-463": "2026-12-04T19:45:19.425842+00:00",
+    "SHAR-10344": "2026-12-07T23:45:24.858545+00:00",
     "SHAR-10478": "2026-12-01T22:45:14.891094+00:00",
+    "SHAR-10504": "2026-12-07T23:45:24.858545+00:00",
     "SHAR-10603": "2026-11-25T05:45:15.276432+00:00",
     "SHAR-10604": "2026-12-02T06:45:16.128477+00:00",
     "SHAR-10605": "2026-11-25T05:45:15.276432+00:00",
@@ -45,6 +47,7 @@
     "SHAR-10779": "2026-12-03T15:45:17.378221+00:00",
     "SHAR-10802": "2026-12-04T18:45:17.055604+00:00",
     "SHAR-4325": "2026-12-02T01:45:17.632982+00:00",
+    "SHAR-5218": "2026-12-07T23:45:24.858545+00:00",
     "SHAR-9882": "2026-12-02T13:45:16.477779+00:00",
     "SW-1481": "2026-11-24T20:45:18.885577+00:00",
     "SW-1703": "2026-12-07T19:45:16.733867+00:00",
@@ -99,7 +102,7 @@
     "TP-45026": "2026-12-03T16:45:18.036652+00:00"
   },
   "last_digest_dm": "2026-12-07T14:45:17.009075+00:00",
-  "last_full_run": "2026-12-07T22:45:19.624057+00:00",
+  "last_full_run": "2026-12-07T23:45:28.500673+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -167,19 +170,19 @@
       "tickets_announced": 47
     },
     "2026-W50": {
-      "announce_minutes_samples": 5,
-      "announce_minutes_total": 167.97,
-      "channel_posts": 5,
+      "announce_minutes_samples": 8,
+      "announce_minutes_total": 284.11,
+      "channel_posts": 6,
       "daily_lists": 1,
       "fix_incoming_announced": 1,
-      "people_tagged": 8,
+      "people_tagged": 10,
       "recap_tickets": 3,
       "recaps": 1,
-      "status_dms": 1,
+      "status_dms": 3,
       "table_bulk_flagged": 1,
       "table_drops_alerted": 1,
       "table_resolved_alerted": 17,
-      "tickets_announced": 5
+      "tickets_announced": 8
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
@@ -229,9 +232,9 @@
     "SHAR-10253": "Done",
     "SHAR-10261": "Done",
     "SHAR-10275": "Done",
-    "SHAR-10344": "Ready for Dev",
+    "SHAR-10344": "Done",
     "SHAR-10432": "Ready for Dev",
-    "SHAR-10504": "Ready for Dev",
+    "SHAR-10504": "Done",
     "SHAR-10603": "Done",
     "SHAR-10604": "Cancelled",
     "SHAR-10629": "Done",
