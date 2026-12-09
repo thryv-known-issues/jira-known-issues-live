@@ -72,7 +72,9 @@
     "TP-44665": "2026-12-02T05:45:16.717451+00:00",
     "TP-44671": "2026-12-09T21:45:16.852316+00:00",
     "TP-45053": "2026-12-03T21:45:27.215644+00:00",
+    "TP-45094": "2026-12-09T22:45:17.648031+00:00",
     "TP-45179": "2026-12-04T16:45:16.235120+00:00",
+    "TP-45180": "2026-12-09T22:45:17.648031+00:00",
     "TP-45622": "2026-12-09T19:45:17.538136+00:00",
     "TSM-581132": "2026-12-09T04:45:16.587755+00:00"
   },
@@ -84,7 +86,7 @@
     "TP-45026": "2026-12-03T16:45:18.036652+00:00"
   },
   "last_digest_dm": "2026-12-09T14:45:17.715479+00:00",
-  "last_full_run": "2026-12-09T21:45:20.497271+00:00",
+  "last_full_run": "2026-12-09T22:45:20.481827+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -152,21 +154,21 @@
       "tickets_announced": 47
     },
     "2026-W50": {
-      "announce_minutes_ignored": 3,
+      "announce_minutes_ignored": 5,
       "announce_minutes_samples": 20,
       "announce_minutes_total": 690.04,
-      "channel_posts": 18,
+      "channel_posts": 19,
       "daily_lists": 3,
       "fix_incoming_announced": 3,
-      "people_tagged": 33,
+      "people_tagged": 37,
       "recap_tickets": 3,
       "recaps": 1,
-      "status_dms": 7,
+      "status_dms": 9,
       "table_bulk_flagged": 1,
       "table_drops_alerted": 3,
       "table_resolved_alerted": 20,
       "table_rows_restored": 1,
-      "tickets_announced": 23
+      "tickets_announced": 25
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
@@ -308,8 +310,8 @@
     "TP-44661": "Ready for Dev",
     "TP-44662": "Done",
     "TP-44774": "Ready for Dev",
-    "TP-45094": "Ready for Production",
-    "TP-45180": "Ready for Production",
+    "TP-45094": "Production",
+    "TP-45180": "Production",
     "TP-45605": "In Progress",
     "TP-45622": "Done",
     "TPS-236": "Closed",
@@ -794,9 +796,9 @@
       "TP-45047": 20399662,
       "TP-45053": 20333334,
       "TP-45059": 20429513,
-      "TP-45094": 20434407,
+      "TP-45094": 20435861,
       "TP-45179": 20373222,
-      "TP-45180": 20434408,
+      "TP-45180": 20435464,
       "TP-45208": 20325765,
       "TP-45430": 20435037,
       "TP-45436": 20399240,
