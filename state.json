@@ -95,7 +95,7 @@
     "TP-45026": "2026-12-03T16:45:18.036652+00:00"
   },
   "last_digest_dm": "2026-12-08T14:45:19.068388+00:00",
-  "last_full_run": "2026-12-09T04:45:17.891906+00:00",
+  "last_full_run": "2026-12-09T05:45:15.156597+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -184,6 +184,7 @@
     "AR-74840": "Complete",
     "AR-75451": "Complete",
     "AR-77286": "Complete",
+    "AR-77743": "Manager approval",
     "CCPT-1784": "Ready for Dev",
     "CCPT-4768": "Ready for Dev",
     "CCPT-5327": "Done",
