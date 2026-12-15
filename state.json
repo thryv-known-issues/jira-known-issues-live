@@ -107,7 +107,7 @@
     "TP-45026": "2026-12-03T16:45:18.036652+00:00"
   },
   "last_digest_dm": "2026-12-14T15:45:19.684087+00:00",
-  "last_full_run": "2026-12-15T11:45:16.045095+00:00",
+  "last_full_run": "2026-12-15T12:45:17.875534+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -197,7 +197,7 @@
       "channel_posts": 2,
       "daily_lists": 1,
       "people_tagged": 4,
-      "status_dms": 1,
+      "status_dms": 2,
       "table_drops_alerted": 1,
       "table_resolved_alerted": 3,
       "table_rows_restored": 1,
@@ -209,7 +209,7 @@
     "AR-74840": "Complete",
     "AR-75451": "Complete",
     "AR-77286": "Complete",
-    "AR-77743": "Work In Progress",
+    "AR-77743": "Complete",
     "CCPT-1784": "Ready for Dev",
     "CCPT-4768": "Ready for Dev",
     "CCPT-5327": "Done",
