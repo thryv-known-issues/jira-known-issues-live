@@ -25,11 +25,13 @@
     "MCI-573": "2026-12-10T06:45:16.791453+00:00",
     "MCI-588": "2026-12-10T06:45:16.791453+00:00",
     "PDEV-20250": "2026-12-15T13:45:17.198887+00:00",
+    "SEO-398": "2026-12-16T04:45:17.789592+00:00",
     "SEO-408": "2026-12-15T22:45:15.672447+00:00",
     "SEO-413": "2026-12-03T15:45:17.378221+00:00",
     "SEO-463": "2026-12-04T19:45:19.425842+00:00",
     "SEO-468": "2026-12-09T19:45:17.538136+00:00",
     "SEO-470": "2026-12-15T18:45:17.949709+00:00",
+    "SEO-473": "2026-12-16T04:45:17.789592+00:00",
     "SEO-480": "2026-12-15T23:45:15.251339+00:00",
     "SHAR-10084": "2026-12-09T17:45:19.420150+00:00",
     "SHAR-10340": "2026-12-15T17:45:17.080725+00:00",
@@ -113,7 +115,7 @@
     "TP-45867": "2026-12-15T18:45:17.949709+00:00"
   },
   "last_digest_dm": "2026-12-15T14:45:23.602098+00:00",
-  "last_full_run": "2026-12-16T03:45:19.500299+00:00",
+  "last_full_run": "2026-12-16T04:45:20.295730+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -198,17 +200,17 @@
       "tickets_announced": 59
     },
     "2026-W51": {
-      "announce_minutes_samples": 15,
-      "announce_minutes_total": 426.1,
-      "channel_posts": 11,
+      "announce_minutes_samples": 17,
+      "announce_minutes_total": 463.92,
+      "channel_posts": 12,
       "daily_lists": 2,
       "fix_incoming_announced": 2,
-      "people_tagged": 23,
-      "status_dms": 4,
+      "people_tagged": 26,
+      "status_dms": 5,
       "table_drops_alerted": 2,
       "table_resolved_alerted": 7,
       "table_rows_restored": 1,
-      "tickets_announced": 15
+      "tickets_announced": 17
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
@@ -256,7 +258,7 @@
     "SEO-414": "Done",
     "SEO-463": "Done",
     "SEO-468": "Done",
-    "SEO-473": "Ready for Dev",
+    "SEO-473": "Done",
     "SEO-476": "Ready for Dev",
     "SHAR-10121": "Done",
     "SHAR-10123": "Done",
