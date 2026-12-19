@@ -143,7 +143,7 @@
     "TP-45867": "2026-12-15T18:45:17.949709+00:00"
   },
   "last_digest_dm": "2026-12-18T14:45:22.179036+00:00",
-  "last_full_run": "2026-12-19T03:45:22.379339+00:00",
+  "last_full_run": "2026-12-19T04:45:20.020473+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -249,7 +249,7 @@
     "AR-77286": "Complete",
     "AR-77743": "Complete",
     "AR-78094": "Complete",
-    "AR-78131": "Manager approval",
+    "AR-78131": "Trustee Approval",
     "CCPT-1784": "Ready for Dev",
     "CCPT-4768": "Ready for Dev",
     "CCPT-5327": "Done",
@@ -405,6 +405,7 @@
     "TP-46589": "Open",
     "TP-46591": "Open",
     "TP-46603": "Open",
+    "TP-46618": "Open",
     "TP-5586": "Done",
     "TPS-236": "Closed",
     "TPS-242": "Closed",
