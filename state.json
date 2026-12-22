@@ -53,6 +53,7 @@
     "SEO-497": "2026-12-18T21:45:20.185157+00:00",
     "SEO-498": "2026-12-18T21:45:20.185157+00:00",
     "SEO-499": "2026-12-18T21:45:20.185157+00:00",
+    "SEO-500": "2026-12-22T23:00:26.571066+00:00",
     "SEO-501": "2026-12-22T18:00:31.094544+00:00",
     "SHAR-10084": "2026-12-09T17:45:19.420150+00:00",
     "SHAR-10340": "2026-12-15T17:45:17.080725+00:00",
@@ -61,7 +62,6 @@
     "SHAR-10686": "2026-12-10T05:45:21.467242+00:00",
     "SHAR-10786": "2026-12-15T16:45:17.771696+00:00",
     "SHAR-10788": "2026-12-10T17:45:17.977345+00:00",
-    "SHAR-10953": "2026-12-08T22:45:16.439130+00:00",
     "SHAR-10985": "2026-12-09T20:45:19.456416+00:00",
     "SHAR-11008": "2026-12-10T05:45:21.467242+00:00",
     "SHAR-11022": "2026-12-16T18:45:14.995235+00:00",
@@ -139,7 +139,7 @@
     "TP-45867": "2026-12-15T18:45:17.949709+00:00"
   },
   "last_digest_dm": "2026-12-22T14:00:31.393398+00:00",
-  "last_full_run": "2026-12-22T22:00:42.181163+00:00",
+  "last_full_run": "2026-12-22T23:00:29.113105+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -239,18 +239,18 @@
     },
     "2026-W52": {
       "announce_minutes_ignored": 1,
-      "announce_minutes_samples": 11,
-      "announce_minutes_total": 272.42,
-      "channel_posts": 11,
+      "announce_minutes_samples": 12,
+      "announce_minutes_total": 330.08,
+      "channel_posts": 12,
       "daily_lists": 2,
       "fix_incoming_announced": 2,
-      "people_tagged": 18,
+      "people_tagged": 19,
       "recap_tickets": 1,
       "recaps": 1,
-      "status_dms": 9,
+      "status_dms": 10,
       "table_bulk_flagged": 2,
       "table_resolved_alerted": 13,
-      "tickets_announced": 12
+      "tickets_announced": 13
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
@@ -303,7 +303,7 @@
     "SEO-473": "Done",
     "SEO-476": "In Progress",
     "SEO-499": "Done",
-    "SEO-500": "In Progress",
+    "SEO-500": "Done",
     "SHAR-10121": "Done",
     "SHAR-10123": "Done",
     "SHAR-10253": "Done",
