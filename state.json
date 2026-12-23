@@ -32,6 +32,7 @@
     "SEO-407": "2026-12-18T20:45:21.318204+00:00",
     "SEO-408": "2026-12-15T22:45:15.672447+00:00",
     "SEO-412": "2026-12-17T20:45:15.246143+00:00",
+    "SEO-467": "2026-12-23T15:00:48.435818+00:00",
     "SEO-468": "2026-12-09T19:45:17.538136+00:00",
     "SEO-470": "2026-12-15T18:45:17.949709+00:00",
     "SEO-471": "2026-12-16T23:45:17.547210+00:00",
@@ -137,10 +138,11 @@
     "TP-44454": "2026-12-23T04:00:31.867014+00:00",
     "TP-44830": "2026-12-15T18:45:17.949709+00:00",
     "TP-44838": "2026-12-22T15:00:28.679010+00:00",
-    "TP-45867": "2026-12-15T18:45:17.949709+00:00"
+    "TP-45867": "2026-12-15T18:45:17.949709+00:00",
+    "TP-46571": "2026-12-23T15:00:48.435818+00:00"
   },
   "last_digest_dm": "2026-12-23T14:00:27.124634+00:00",
-  "last_full_run": "2026-12-23T14:00:27.906254+00:00",
+  "last_full_run": "2026-12-23T15:00:50.276232+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -240,19 +242,19 @@
     },
     "2026-W52": {
       "announce_minutes_ignored": 1,
-      "announce_minutes_samples": 13,
-      "announce_minutes_total": 374.03,
-      "channel_posts": 14,
+      "announce_minutes_samples": 14,
+      "announce_minutes_total": 396.31,
+      "channel_posts": 16,
       "daily_lists": 3,
       "duplicates_consolidated": 1,
-      "fix_incoming_announced": 3,
-      "people_tagged": 22,
+      "fix_incoming_announced": 4,
+      "people_tagged": 24,
       "recap_tickets": 1,
       "recaps": 1,
       "status_dms": 11,
       "table_bulk_flagged": 2,
       "table_resolved_alerted": 13,
-      "tickets_announced": 14
+      "tickets_announced": 15
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
