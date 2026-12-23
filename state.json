@@ -134,12 +134,13 @@
   "channel_incoming": {
     "TP-38522": "2026-12-11T14:45:28.840884+00:00",
     "TP-41489": "2026-12-22T16:00:32.931346+00:00",
+    "TP-44454": "2026-12-23T04:00:31.867014+00:00",
     "TP-44830": "2026-12-15T18:45:17.949709+00:00",
     "TP-44838": "2026-12-22T15:00:28.679010+00:00",
     "TP-45867": "2026-12-15T18:45:17.949709+00:00"
   },
   "last_digest_dm": "2026-12-22T14:00:31.393398+00:00",
-  "last_full_run": "2026-12-23T03:00:27.417751+00:00",
+  "last_full_run": "2026-12-23T04:00:33.070835+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -241,13 +242,13 @@
       "announce_minutes_ignored": 1,
       "announce_minutes_samples": 12,
       "announce_minutes_total": 330.08,
-      "channel_posts": 12,
+      "channel_posts": 13,
       "daily_lists": 2,
-      "fix_incoming_announced": 2,
-      "people_tagged": 19,
+      "fix_incoming_announced": 3,
+      "people_tagged": 20,
       "recap_tickets": 1,
       "recaps": 1,
-      "status_dms": 10,
+      "status_dms": 11,
       "table_bulk_flagged": 2,
       "table_resolved_alerted": 13,
       "tickets_announced": 13
@@ -399,7 +400,7 @@
     "TP-44058": "Done",
     "TP-44059": "Done",
     "TP-44423": "In Progress",
-    "TP-44454": "Code Review",
+    "TP-44454": "Integration",
     "TP-44642": "Done",
     "TP-44658": "Production",
     "TP-44661": "Ready for Dev",
