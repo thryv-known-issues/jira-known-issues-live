@@ -105,8 +105,8 @@
     "TP-45867": "2026-12-15T18:45:17.949709+00:00",
     "TP-46571": "2026-12-23T15:00:48.435818+00:00"
   },
-  "last_digest_dm": "2026-12-25T14:00:25.645563+00:00",
-  "last_full_run": "2026-12-28T13:00:44.144324+00:00",
+  "last_digest_dm": "2026-12-28T14:00:28.656618+00:00",
+  "last_full_run": "2026-12-28T14:00:29.365759+00:00",
   "metrics": {
     "2026-W46": {
       "channel_posts": 9,
@@ -220,6 +220,9 @@
       "table_resolved_alerted": 35,
       "table_rows_restored": 20,
       "tickets_announced": 24
+    },
+    "2026-W53": {
+      "daily_lists": 1
     }
   },
   "people_snapshot_done": "one-time-test-2026-10-21",
